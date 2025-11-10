@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acha CEP - Kairos</title>
+    <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+    <h1>Buscar CEP</h1>
+
+    <form onsubmit="buscarCEP(event)">
+        <input 
+            type="text" 
+            id="input-cep" 
+            placeholder="Digite seu CEP"
+            required 
+            maxlength="8"
+            pattern="[0-9]{8}"
+            title="Digite apenas números (8 dígitos)"
+        >
+        <button type="submit">Buscar</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="./java.js"></script>
+</body>
+</html>
